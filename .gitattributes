@@ -1,0 +1,38 @@
+# Normalize all text files to LF in the repository.
+# A committed .gitattributes overrides each developer's core.autocrlf, so line
+# endings are consistent across Windows and macOS regardless of local git config.
+* text=auto eol=lf
+
+# Windows batch scripts run under cmd.exe, which can misbehave with LF (e.g.
+# mid-file goto/call labels), so keep them CRLF.
+*.cmd text eol=crlf
+*.bat text eol=crlf
+
+# Visual Studio owns the .sln format: it regenerates the file (CRLF, with a BOM)
+# whenever projects or build configs change, so we leave it entirely untouched
+# rather than normalize it. Marking it as not-text keeps git from diffing or
+# re-encoding it, which is what a "leave it exactly as VS wrote it" carve-out
+# actually means.
+*.sln -text
+
+# Binary files: never normalize line endings or treat as text.
+*.pdf  binary
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.bmp  binary
+*.ico  binary
+*.gif  binary
+*.ttf  binary
+*.woff binary
+*.woff2 binary
+*.eot  binary
+*.xls  binary
+*.xlsx binary
+*.xlt  binary
+*.dot  binary
+*.dotx binary
+*.doc  binary
+*.docx binary
+*.zip  binary
+*.gz   binary
