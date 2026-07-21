@@ -8,13 +8,6 @@
 *.cmd text eol=crlf
 *.bat text eol=crlf
 
-# Visual Studio owns the .sln format: it regenerates the file (CRLF, with a BOM)
-# whenever projects or build configs change, so we leave it entirely untouched
-# rather than normalize it. Marking it as not-text keeps git from diffing or
-# re-encoding it, which is what a "leave it exactly as VS wrote it" carve-out
-# actually means.
-*.sln -text
-
 # Binary files: never normalize line endings or treat as text.
 *.pdf  binary
 *.png  binary

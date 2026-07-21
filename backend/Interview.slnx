@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Interview.App/Interview.App.csproj" />
+  <Project Path="Interview.Test/Interview.Test.csproj" />
+</Solution>
