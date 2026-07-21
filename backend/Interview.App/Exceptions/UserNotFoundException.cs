@@ -1,4 +1,4 @@
-﻿namespace Interview.App.Exceptions;
+namespace Interview.App.Exceptions;
 
 public class UserNotFoundException : Exception
 {

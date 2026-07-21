@@ -1,4 +1,4 @@
-﻿namespace Interview.App.Models;
+namespace Interview.App.Models;
 
 public class UserModel
 {

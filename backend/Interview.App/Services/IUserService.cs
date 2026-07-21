@@ -1,4 +1,4 @@
-﻿using Interview.App.Models;
+using Interview.App.Models;
 
 namespace Interview.App.Services;
 
