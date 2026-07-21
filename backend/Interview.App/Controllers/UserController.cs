@@ -1,4 +1,4 @@
-﻿using Interview.App.Exceptions;
+using Interview.App.Exceptions;
 using Interview.App.Models;
 using Interview.App.Services;
 using Microsoft.AspNetCore.Mvc;

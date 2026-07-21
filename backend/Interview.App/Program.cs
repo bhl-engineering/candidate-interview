@@ -1,4 +1,4 @@
-﻿using Interview.App.Services;
+using Interview.App.Services;
 using Microsoft.AspNetCore.Builder;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;

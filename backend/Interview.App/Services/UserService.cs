@@ -1,4 +1,4 @@
-﻿using Interview.App.Exceptions;
+using Interview.App.Exceptions;
 using Interview.App.Models;
 
 namespace Interview.App.Services;

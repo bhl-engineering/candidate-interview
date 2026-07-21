@@ -1,0 +1,3 @@
+
+# BHL-5757 one-time EOL/BOM normalization
+03a9cdaf304f96fdcf7393e87a647155e671af00  # strip UTF-8 BOMs from tracked text files
